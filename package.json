@@ -50,5 +50,11 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "resolutions": {
+    "cross-spawn": "7.1.2"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2"
+  }
 }
